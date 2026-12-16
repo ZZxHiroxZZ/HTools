@@ -1,3 +1,3 @@
-# HUsage Releases
+# HTools
 
-Kênh phát hành tự động cho HUsage (macOS).
+Kênh phát hành tự động cho **HTools** (macOS menu bar — AI + DaVinci).
